@@ -40,3 +40,9 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;三、集成架构
 ### task6
 &emsp;&emsp;&emsp;此部分由朱思宇负责设计讲解
+### task8
+&emsp;&emsp;由翟思恒编写。
+### task9
+&emsp;&emsp;由翟思恒编写。
+### task12
+&emsp;&emsp;由张荷编写。
